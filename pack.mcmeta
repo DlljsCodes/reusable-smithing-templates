@@ -1,13 +1,13 @@
 {
   "pack": {
-    "pack_format": 121,
+    "pack_format": 129,
     "supported_formats": {
       "min_inclusive": 48,
-      "max_inclusive": 121
+      "max_inclusive": 129
     },
     "description": "Makes smithing templates reusable.",
     "min_format": 48,
-    "max_format": 121
+    "max_format": 129
   },
   "overlays": {
     "entries": [
