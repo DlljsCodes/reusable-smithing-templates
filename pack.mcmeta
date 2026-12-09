@@ -1,16 +1,25 @@
 {
   "pack": {
-    "pack_format": 101,
+    "pack_format": 129,
     "supported_formats": {
       "min_inclusive": 48,
-      "max_inclusive": 101
+      "max_inclusive": 129
     },
-    "description": "Makes smithing templates reusable. By Dlljs.",
+    "description": "Makes smithing templates reusable.",
     "min_format": 48,
-    "max_format": 101
+    "max_format": 129
   },
   "overlays": {
     "entries": [
+      {
+        "formats": {
+          "min_inclusive": 48,
+          "max_inclusive": 110
+        },
+        "directory": "26_2_advancement",
+        "min_format": 48,
+        "max_format": 110
+      },
       {
         "formats": 48,
         "directory": "1_21_recipe",

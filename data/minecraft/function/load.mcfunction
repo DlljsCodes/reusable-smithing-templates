@@ -1,1 +1,0 @@
-say Reusable Smithing Templates data pack v1.0.6 has been loaded

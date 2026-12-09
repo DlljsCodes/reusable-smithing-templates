@@ -4,7 +4,7 @@
       "smith_wild_armor_trim": {
         "trigger": "minecraft:recipe_crafted",
         "conditions": {
-          "recipe_id": "minecraft:wild_armor_trim_smithing_template_smithing_trim"
+          "recipes": "minecraft:wild_armor_trim_smithing_template_smithing_trim"
         }
       }
     },
