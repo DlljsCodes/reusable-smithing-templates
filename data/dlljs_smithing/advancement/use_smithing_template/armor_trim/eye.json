@@ -4,7 +4,7 @@
       "smith_eye_armor_trim": {
         "trigger": "minecraft:recipe_crafted",
         "conditions": {
-          "recipe_id": "minecraft:eye_armor_trim_smithing_template_smithing_trim"
+          "recipes": "minecraft:eye_armor_trim_smithing_template_smithing_trim"
         }
       }
     },

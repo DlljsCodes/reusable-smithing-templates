@@ -4,55 +4,55 @@
       "smith_sword": {
         "trigger": "minecraft:recipe_crafted",
         "conditions": {
-          "recipe_id": "minecraft:netherite_sword_smithing"
+          "recipes": "minecraft:netherite_sword_smithing"
         }
       },
       "smith_pickaxe": {
         "trigger": "minecraft:recipe_crafted",
         "conditions": {
-          "recipe_id": "minecraft:netherite_pickaxe_smithing"
+          "recipes": "minecraft:netherite_pickaxe_smithing"
         }
       },
       "smith_axe": {
         "trigger": "minecraft:recipe_crafted",
         "conditions": {
-          "recipe_id": "minecraft:netherite_axe_smithing"
+          "recipes": "minecraft:netherite_axe_smithing"
         }
       },
       "smith_shovel": {
         "trigger": "minecraft:recipe_crafted",
         "conditions": {
-          "recipe_id": "minecraft:netherite_shovel_smithing"
+          "recipes": "minecraft:netherite_shovel_smithing"
         }
       },
       "smith_hoe": {
         "trigger": "minecraft:recipe_crafted",
         "conditions": {
-          "recipe_id": "minecraft:netherite_hoe_smithing"
+          "recipes": "minecraft:netherite_hoe_smithing"
         }
       },
       "smith_helmet": {
         "trigger": "minecraft:recipe_crafted",
         "conditions": {
-          "recipe_id": "minecraft:netherite_helmet_smithing"
+          "recipes": "minecraft:netherite_helmet_smithing"
         }
       },
       "smith_chestplate": {
         "trigger": "minecraft:recipe_crafted",
         "conditions": {
-          "recipe_id": "minecraft:netherite_chestplate_smithing"
+          "recipes": "minecraft:netherite_chestplate_smithing"
         }
       },
       "smith_leggings": {
         "trigger": "minecraft:recipe_crafted",
         "conditions": {
-          "recipe_id": "minecraft:netherite_leggings_smithing"
+          "recipes": "minecraft:netherite_leggings_smithing"
         }
       },
       "smith_boots": {
         "trigger": "minecraft:recipe_crafted",
         "conditions": {
-          "recipe_id": "minecraft:netherite_boots_smithing"
+          "recipes": "minecraft:netherite_boots_smithing"
         }
       }
     },
